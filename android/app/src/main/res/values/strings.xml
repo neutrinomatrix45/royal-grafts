@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Royal Grafts</string>
+
+    <string name="play">PLAY</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="menu">MENU</string>
+    <string name="rules">RULES</string>
+    <string name="settings">SETTINGS</string>
+    <string name="resume">RESUME</string>
+    <string name="save">SAVE</string>
+    <string name="close">CLOSE</string>
+    <string name="graft_action">TAP TO GRAFT</string>
+    <string name="strike_out">STRIKE OUT</string>
+    <string name="clear_selection">CLEAR</string>
+
+    <string name="splash_title_first">ROYAL</string>
+    <string name="splash_title_second">GRAFTS</string>
+    <string name="splash_subtitle">PALACE ORCHARD LEDGER</string>
+    <string name="splash_loading">LOADING LEDGER</string>
+
+    <string name="menu_eyebrow">PLOT LEDGER No. VII</string>
+    <string name="menu_tagline">RESTORE THE PALACE LINEAGE</string>
+    <string name="menu_hint">HOW TO: LINK EACH SEEDLING TO TWO PARENTS</string>
+    <string name="menu_empty">NO LEDGER ENTRIES YET</string>
+
+    <string name="game_plot">PLOT %1$s</string>
+    <string name="game_sealed">GRAFTS SEALED %1$d OF %2$d</string>
+    <string name="game_target">TARGET SEEDLING %1$s</string>
+
+    <string name="trait_leaf">LEAF</string>
+    <string name="trait_stem">STEM</string>
+    <string name="trait_pit">PIT</string>
+    <string name="leaf_jade">JADE</string>
+    <string name="leaf_amber">AMBER</string>
+    <string name="leaf_crimson">CRIMSON</string>
+    <string name="stem_upright">UPRIGHT</string>
+    <string name="stem_slanted">SLANTED</string>
+    <string name="stem_arched">ARCHED</string>
+    <string name="pit_round">ROUND</string>
+    <string name="pit_oval">OVAL</string>
+    <string name="pit_pointed">POINTED</string>
+    <string name="badge_jade">J</string>
+    <string name="badge_amber">A</string>
+    <string name="badge_crimson">C</string>
+
+    <string name="stat_score">SCORE</string>
+    <string name="stat_line">LINE</string>
+    <string name="stat_open">OPEN</string>
+    <string name="stat_links">LINKS SEALED</string>
+    <string name="stat_best_line">BEST LINE</string>
+    <string name="stat_best_pedigree">BEST PEDIGREE</string>
+    <string name="stat_deepest_plot">DEEPEST PLOT</string>
+    <string name="mult_one">x1</string>
+    <string name="mult_one_half">x1.5</string>
+    <string name="mult_two">x2</string>
+    <string name="mult_three">x3</string>
+
+    <string name="banner_rules_out">NEW LINK RULES OUT %1$s FOR SEEDLING %2$s</string>
+    <string name="banner_forced">EVERY VARIETY MUST APPEAR - %1$s IS NOW FORCED ON SEEDLING %2$s</string>
+    <string name="banner_sealed">GRAFT SEALED - SEEDLING %1$s IS PROVEN</string>
+    <string name="banner_reject_traits">THE TRAITS DO NOT MATCH THIS PAIR</string>
+    <string name="banner_reject_cover">THE LEDGER RULES REJECT THIS PAIR</string>
+    <string name="banner_plot_restored">PLOT RESTORED</string>
+
+    <string name="hint_select_two">Select two parent varieties</string>
+    <string name="state_ready">Ready</string>
+    <string name="state_available">Available</string>
+    <string name="state_selected">Selected</string>
+    <string name="state_struck">Struck out</string>
+    <string name="state_marking_on">Marking mode on</string>
+    <string name="state_marking_off">Marking mode off</string>
+    <string name="state_on">On</string>
+    <string name="state_off">Off</string>
+
+    <string name="cd_pause">Pause the lantern</string>
+    <string name="cd_seals">Wax seals remaining</string>
+    <string name="cd_seal">Wax seal of the palace archive</string>
+    <string name="cd_logo">Royal grafting crest</string>
+    <string name="cd_knife">Grafting knife</string>
+    <string name="cd_home">Return to the ledger menu</string>
+    <string name="cd_leaf">Pressed leaf sprig</string>
+    <string name="cd_stem">Stem branch sample</string>
+    <string name="cd_pit">Fruit pit section</string>
+    <string name="cd_best_pedigree">Best pedigree score %1$d</string>
+    <string name="cd_deepest_plot">Deepest plot reached %1$s</string>
+
+    <string name="result_seals">THE LINE IS LOST</string>
+    <string name="result_lantern">THE LANTERN BURNED OUT</string>
+    <string name="result_points">YOU WON %1$d PEDIGREE POINTS</string>
+    <string name="result_no_luck">NO LUCK - THE LEDGER CLOSES</string>
+    <string name="result_record">NEW LEDGER RECORD</string>
+    <string name="result_seed">PLOT %1$s - LEDGER SEED %2$d</string>
+
+    <string name="pause_title">THE LANTERN IS HOODED</string>
+    <string name="pause_progress">Plot %1$s - %2$d of %3$d grafts sealed. The lantern waits.</string>
+
+    <string name="settings_title">LEDGER SETTINGS</string>
+    <string name="settings_start_plot">STARTING PLOT</string>
+    <string name="settings_auto_strike">AUTO-STRIKE RULED-OUT CRESTS</string>
+    <string name="settings_auto_strike_hint">The solver crosses out crests it has proven impossible.</string>
+    <string name="settings_contrast">HIGH CONTRAST GLYPHS</string>
+    <string name="settings_contrast_hint">Hatching and letter badges carry each trait, not colour alone.</string>
+
+    <string name="almanac_title">THE GRAFTING ALMANAC</string>
+    <string name="almanac_hero">THREE TRAITS, THREE RULES, TWO PARENTS</string>
+    <string name="rule_leaf_title">LEAF COLOUR - THE DOMINANCE RULE</string>
+    <string name="rule_leaf_body">Crimson over amber over jade. Matching parents pass their colour on; differing parents pass on the more dominant one.</string>
+    <string name="rule_stem_title">STEM ANGLE - THE ROOTSTOCK RULE</string>
+    <string name="rule_stem_body">Matching parents pass their angle on; differing parents produce the third angle, the one neither parent carries.</string>
+    <string name="rule_pit_title">PIT SHAPE - THE ELDER RULE</string>
+    <string name="rule_pit_body">The pit always follows the parent with the earlier vintage year.</string>
+    <string name="rule_ledger_title">THE LEDGER RULES</string>
+    <string name="rule_ledger_body">Every variety must appear in at least one proven link, and no pair of parents grafts more than one seedling.</string>
+    <string name="almanac_table">SEALS 3 - LANTERN 75 S - EVERY VARIETY MUST APPEAR</string>
+    <string name="almanac_example_title">WORKED EXAMPLE</string>
+    <string name="almanac_example_reading">The seedling reads %1$s, %2$s, %3$s.</string>
+    <string name="almanac_example_candidates">Of the fifteen possible pairs only %1$d satisfy all three trait rules, and the ledger rules settle the rest.</string>
+    <string name="almanac_example_answer">The surviving pair is %1$s and %2$s.</string>
+    <string name="almanac_legend_title">TRAIT LEGEND</string>
+    <string name="almanac_varieties_title">PALACE VARIETIES</string>
+
+    <string name="variety_coronet_pear">CORONET PEAR</string>
+    <string name="variety_queens_damson">QUEENS DAMSON</string>
+    <string name="variety_gilded_quince">GILDED QUINCE</string>
+    <string name="variety_velvet_medlar">VELVET MEDLAR</string>
+    <string name="variety_crimson_warden">CRIMSON WARDEN</string>
+    <string name="variety_orchard_sovereign">ORCHARD SOVEREIGN</string>
+    <string name="variety_ivory_greengage">IVORY GREENGAGE</string>
+    <string name="variety_regent_nectarine">REGENT NECTARINE</string>
+</resources>

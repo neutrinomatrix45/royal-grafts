@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RoyalGrafts" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/ic_launch_ledger</item>
+    </style>
+</resources>
